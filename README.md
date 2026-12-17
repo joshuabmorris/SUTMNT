@@ -10,9 +10,14 @@ Created by Joshua Morris in support of PhD research, with support from Dr. Matth
 
 ## Repository Contents:
 - Experimental
-  -  MATLAB scripting pipeline.
-  - Raw data CSV files, captured using LabVIEW (The .csv's have been compressed to .zip archives to reduce their size. Before using them, ensure they're extracted to the 'data/' folder).
-
+  - MATLAB pipeline.
+  - LabView .csv output files.
+- Numerical
+  - MATLAB pipeline.
+  - NASTRAN .bdf source files, as well as .f06 and .h5 output files.
+- Papers
+ 
+NOTE: some of these data files have been compressed to .zip archives to reduce their size. Before using them, ensure they're extracted to the respective 'data/' folder.
 ## Associated Publications
 This repository is kept in relation to the following:
 - '[Experimental Quantification of Coupled Thermal-Mechanical Nonlinearities in a Bolted Joint](https://github.com/joshuabmorris/SUTMNT/blob/main/papers/ExperimentalQuantificationofCoupledThermal-MechanicalNonlinearitiesinaBoltedJoint.pdf)', ISMA 2026 Conference Proceedings, Leuven, Belgium.
